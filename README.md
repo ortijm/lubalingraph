@@ -1,2 +1,2 @@
 # lubalingraph
-A repository of lubalin Graph's typeface
+A repository of Lubalin Graph's typeface
